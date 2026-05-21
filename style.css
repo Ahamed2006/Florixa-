@@ -1,0 +1,95 @@
+/* Custom Styles for nuances not covered by utilities */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.hero-section {
+    background-image: linear-gradient(to right, rgba(244, 246, 245, 0.9) 0%, rgba(244, 246, 245, 0.4) 100%), url('https://images.unsplash.com/photo-1563241527-3004b7be0ffd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.promo-section-bg {
+    background-color: #f7f9f8;
+}
+
+.testimonial-section {
+    background-image: url('https://images.unsplash.com/photo-1507290439931-a861a5a38173?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.testimonial-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.85);
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #ff6f61;
+    transition: width 0.3s;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+.badge.sale {
+    background-color: #ff6f61;
+}
+
+.badge.new {
+    background-color: #333333;
+}
+
+/* Hide scrollbar for category tabs */
+.category-tabs::-webkit-scrollbar {
+    display: none;
+}
+
+.category-tabs {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+/* Newsletter input focus */
+#newsletter-email:focus {
+    border-color: #ff6f61;
+    outline: none;
+}
